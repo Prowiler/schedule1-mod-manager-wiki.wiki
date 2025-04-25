@@ -94,4 +94,4 @@ category.CreateEntry<int>("InternalUsageCounter", 0, IsHidden: true);
 This remains the standard way to hide settings.
 
 
-➡️ Next Step: Implement [Dynamic Settings Updates](Dynamic Settings Updates) using the event system for a significantly better user experience.
+➡️ Next Step: Implement [Dynamic Settings Updates](Dynamic-Settings-Updates) using the event system for a significantly better user experience.
