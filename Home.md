@@ -1,21 +1,51 @@
-# Mod Manager & Phone App Wiki
+# Integration Guide
 
-Welcome to the **Mod Manager & Phone App** Wiki for the Schedule I game! This wiki is designed to help mod creators integrate their mods with the Mod Manager and its in-game Phone App.
+Follow these steps to integrate your mod with the Mod Manager & Phone App:
 
-## Overview
-This mod enhances mod management by providing:
-- A **Main Menu Panel** for enabling/disabling mods.
-- An **in-game Phone App** for configuring mod settings.
+## Requirements
+1. **MelonPreferences**: Your mod must use the MelonPreferences system for settings.
+   - Use `MelonPreferences.CreateCategory()` to register settings categories.
+   - Use `MelonPreferences_Category.CreateEntry<T>()` to define settings entries.
 
-Mod creators can use this wiki to:
-- Learn how to make their mods compatible with the Phone App.
-- Understand the requirements for integrating with the Mod Manager.
-- Access examples and best practices for setting up mod settings.
+2. **DLL Reference**: Ensure your mod references the updated `ModManager&PhoneApp.dll` (v1.7.2+).
 
----
-Explore the pages below to get started:
-- [Integration Guide](Integration-Guide)
-- [Dynamic Settings Updates](Dynamic-Settings-Updates)
-- [Known Issues](Known-Issues)
+## Setting Up Categories
+The in-game Phone App detects settings categories based on your mod's `MelonInfo` name. Use your mod name as a prefix for category identifiers.
 
-Happy modding!
+### Example Setup:
+```c#
+[assembly: MelonInfo(typeof(MyModNamespace.MyModClass), "My Cool Mod", "1.0.0", "Your Name")]
+
+// Create categories with proper naming conventions
+var category = MelonPreferences.CreateCategory("MyCoolMod_Main", "Main Settings");
+var setting = category.CreateEntry<bool>("EnableFeature", true, "Enable Cool Feature");
+```
+
+### Good Examples:
+- `MyCoolMod_MainSettings`
+- `MyCoolMod_Visuals`
+
+### Bad Examples:
+- `VisualSettings` (Does not start with mod name)
+
+## Supported Setting Types
+- **Bool**: Displayed as a toggle.
+- **String, Int, Float**: Displayed as input fields.
+- **KeyCode**: Displayed as rebind buttons.
+
+Other types default to raw text input.
+
+## Category Sorting
+Use numerical prefixes to control the display order:
+```c#
+var catMain = MelonPreferences.CreateCategory("MyCoolMod_01_Main", "Main Settings");
+var catVisuals = MelonPreferences.CreateCategory("MyCoolMod_02_Visuals", "Visual Settings");
+```
+
+## Hiding Settings
+Hide settings using the `IsHidden: true` parameter:
+```c#
+category.CreateEntry<int>("InternalCounter", 0, IsHidden: true);
+```
+
+Move on to [Dynamic Settings Updates](Dynamic-Settings-Updates) for advanced features.
