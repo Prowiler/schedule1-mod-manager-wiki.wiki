@@ -1,51 +1,55 @@
-# Integration Guide
+# Welcome to the Mod Manager & Phone App Wiki!
 
-Follow these steps to integrate your mod with the Mod Manager & Phone App:
+This Wiki is designed to help **mod creators** integrate their mods with the Mod Manager & Phone App for the game **Schedule I**. With this tool, you can provide users with a seamless way to configure your mods both from the **Main Menu** and **in-game**.
 
-## Requirements
-1. **MelonPreferences**: Your mod must use the MelonPreferences system for settings.
-   - Use `MelonPreferences.CreateCategory()` to register settings categories.
-   - Use `MelonPreferences_Category.CreateEntry<T>()` to define settings entries.
+---
 
-2. **DLL Reference**: Ensure your mod references the updated `ModManager&PhoneApp.dll` (v1.7.2+).
+## 📖 Overview
+The **Mod Manager & Phone App** allows users to:
+- Manage mods efficiently through a **Main Menu Panel**.
+- Configure mod settings interactively using the **in-game Phone App**.
+- Save settings directly to the game's configuration files with ease.
 
-## Setting Up Categories
-The in-game Phone App detects settings categories based on your mod's `MelonInfo` name. Use your mod name as a prefix for category identifiers.
+---
 
-### Example Setup:
-```c#
-[assembly: MelonInfo(typeof(MyModNamespace.MyModClass), "My Cool Mod", "1.0.0", "Your Name")]
+## 🛠️ For Mod Creators
+As a mod creator, this Wiki provides:
+- **Step-by-step integration guides** to ensure compatibility with the Mod Manager.
+- Information about **dynamic settings updates** for real-time configuration.
+- Best practices for setting up mod settings and categories.
 
-// Create categories with proper naming conventions
-var category = MelonPreferences.CreateCategory("MyCoolMod_Main", "Main Settings");
-var setting = category.CreateEntry<bool>("EnableFeature", true, "Enable Cool Feature");
-```
+Explore the following pages to get started:
+- [Integration Guide](Integration-Guide): Learn how to make your mod compatible with the Mod Manager.
+- [Dynamic Settings Updates](Dynamic-Settings-Updates): Implement live updates for your settings.
+- [Known Issues](Known-Issues): Understand any current limitations or potential challenges.
 
-### Good Examples:
-- `MyCoolMod_MainSettings`
-- `MyCoolMod_Visuals`
+---
 
-### Bad Examples:
-- `VisualSettings` (Does not start with mod name)
+## 🧩 Features of the Mod Manager & Phone App
 
-## Supported Setting Types
-- **Bool**: Displayed as a toggle.
-- **String, Int, Float**: Displayed as input fields.
-- **KeyCode**: Displayed as rebind buttons.
+### 🖥️ Main Menu Panel
+- **Toggle Mods On/Off**: Enable or disable mods before loading your save.
+- **View Mod Info**: See details like name, author, and version for each mod.
+- **Restart Reminder**: Get notified when changes require a game restart.
 
-Other types default to raw text input.
+### 📱 In-Game Phone App
+- **Configure Settings**: Modify options like toggles, input fields, and keybinds.
+- **Multi-Category Support**: Display settings grouped by categories for better organization.
+- **Dynamic Updates**: Allow settings to apply instantly (if supported by the mod).
 
-## Category Sorting
-Use numerical prefixes to control the display order:
-```c#
-var catMain = MelonPreferences.CreateCategory("MyCoolMod_01_Main", "Main Settings");
-var catVisuals = MelonPreferences.CreateCategory("MyCoolMod_02_Visuals", "Visual Settings");
-```
+---
 
-## Hiding Settings
-Hide settings using the `IsHidden: true` parameter:
-```c#
-category.CreateEntry<int>("InternalCounter", 0, IsHidden: true);
-```
+## 🎯 Developer Highlights
+- **Ease of Use**: Designed with mod creators in mind for quick integration.
+- **Compatibility**: Works with mods using the standard **MelonPreferences** system.
+- **Customizable**: Enables fine control over mod settings and categories.
 
-Move on to [Dynamic Settings Updates](Dynamic-Settings-Updates) for advanced features.
+---
+
+## 🔗 Additional Resources
+- Visit the [Mod Page on Nexus Mods](https://www.nexusmods.com/schedule1/mods/397) for downloads and updates.
+- Refer to the [LICENSE](LICENSE) for usage terms.
+
+---
+
+🚀 **Ready to get started?** Head over to the [Integration Guide](Integration-Guide) to begin!
