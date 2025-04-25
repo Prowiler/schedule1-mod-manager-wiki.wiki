@@ -89,3 +89,7 @@ The UI provides specific controls based on the preference entry's value type, lo
 Use the `IsHidden: true` parameter in `MelonPreferences_Category.CreateEntry<T>()` for internal settings that you do not want exposed in the UI. Hidden entries are skipped during UI population.
 ```csharp
 category.CreateEntry<int>("InternalUsageCounter", 0, IsHidden: true);
+
+This remains the standard way to hide settings.
+
+➡️ Next Step: Implement [Dynamic Settings Updates](https://www.google.com/url?sa=E&q=Dynamic-Settings-Updates) using the event system for a significantly better user experience.
