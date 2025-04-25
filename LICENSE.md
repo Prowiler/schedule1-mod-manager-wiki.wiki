@@ -1,6 +1,6 @@
 # Mod Manager & Phone App - LICENSE
 
-Copyright (c) 2025. All rights reserved.
+Copyright (c) 2025. All rights reserved. 
 
 ---
 
@@ -12,22 +12,22 @@ The copyright holder grants you ("Licensee") a limited, non-exclusive, non-trans
 
 ## Restrictions
 
-Unless otherwise explicitly agreed upon in writing by the copyright holder (2025), you are expressly prohibited from doing any of the following:
+Unless otherwise explicitly agreed upon in writing by the copyright holder, you are expressly prohibited from doing any of the following:
 
-1. **Decompilation and Reverse Engineering**:  
-   You may not decompile, disassemble, reverse engineer, or otherwise attempt to derive the source code or underlying structure, ideas, or algorithms of the Mod, except to the extent that such activity is expressly permitted by applicable law notwithstanding this limitation.
-   
-2. **Modification**:  
-   You may not modify, adapt, translate, or create derivative works based on the Mod or any part thereof.
-   
-3. **Distribution and Redistribution**:  
-   You may not distribute, redistribute, sublicense, rent, lease, lend, sell, assign, or otherwise transfer the Mod, copies of the Mod, or any rights granted by this license to any third party, whether for commercial or non-commercial purposes. This includes, but is not limited to, uploading the Mod to websites, file-sharing services, or modding platforms other than the original official distribution point designated by the copyright holder.
-   
-4. **Commercial Use**:  
-   You may not use the Mod for any commercial purpose, including but not limited to selling the Mod, selling access to the Mod, or using the Mod as part of a commercial service.
-   
-5. **Removing Notices**:  
-   You may not remove or alter any copyright, trademark, or other proprietary notices contained within or on the Mod.
+1.  **Decompilation and Reverse Engineering**:
+    You may not decompile, disassemble, reverse engineer, or otherwise attempt to derive the source code or underlying structure, ideas, or algorithms of the Mod, except to the extent that such activity is expressly permitted by applicable law notwithstanding this limitation.
+
+2.  **Modification**:
+    You may not modify, adapt, translate, or create derivative works based on the Mod or any part thereof.
+
+3.  **Distribution and Redistribution**:
+    You may not distribute, redistribute, sublicense, rent, lease, lend, sell, assign, or otherwise transfer the Mod, copies of the Mod, or any rights granted by this license to any third party, whether for commercial or non-commercial purposes. This includes, but is not limited to, uploading the Mod to websites, file-sharing services, or modding platforms other than the original official distribution point designated by the copyright holder (Nexus Mods page for this mod: `https://www.nexusmods.com/schedule1/mods/397`).
+
+4.  **Commercial Use**:
+    You may not use the Mod for any commercial purpose, including but not limited to selling the Mod, selling access to the Mod, or using the Mod as part of a commercial service.
+
+5.  **Removing Notices**:
+    You may not remove or alter any copyright, trademark, or other proprietary notices contained within or on the Mod.
 
 ---
 
