@@ -10,6 +10,8 @@ When the user clicks the "SAVE" button in either the **Phone App** or the **Main
     *   `ModSettingsEvents.OnPhonePreferencesSaved`: Fired after saving from the **Phone App**.
     *   `ModSettingsEvents.OnMenuPreferencesSaved`: Fired after saving from the **Main Menu Config panel**.
 
+    *   `ModSettingsEvents.RequestUIRefresh()`: Can be executed after editing a MelonPreference to update both, Main Menu and App. The most common use case for this would be a regex check on strings, to dynamically show the user the result after you have applied your own checks.
+
 Mods listening to these events can then immediately reload their settings from the updated `MelonPreferences_Entry.Value` properties and apply the changes to their runtime logic.
 
 **Deprecated Event:**
