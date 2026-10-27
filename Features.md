@@ -350,7 +350,7 @@ A profile remembers which of your mods are on, so you can switch between setups.
 
 *Here nothing changes: all four mods stay on.*
 
-**Copy code** puts the profile on the clipboard as a short text starting with `MMP1:`, to paste in a chat. Mods that are not on Nexus can't travel in a code; save the profile as a file instead.
+**Copy code** puts the profile on the clipboard as a short text starting with `MMP1:`, to paste in a chat. Mods that are not on Nexus can't travel in a code; save the profile as a file instead. Such a file contains those mods' files: only share it when their authors allow it.
 
 **Import** takes a code or a file. Mods you don't have are listed with a link to Nexus Mods.
 

@@ -90,4 +90,7 @@ Every installation shows the check result in the preview. A file with high-risk 
 
 - The check runs on your PC. Files are not uploaded anywhere.
 - **Verify with Nexus** downloads the original file from Nexus Mods to compare it; nothing of yours is sent.
-- Mod Manager talks to Nexus Mods only (mod information, pictures, downloads, your account). Your API key is stored encrypted on your PC and only sent to Nexus Mods.
+- Mod Manager contacts Nexus Mods for mod information, update checks, matching your installed mods and origin checks, also in the background and without a connected account (mod names and authors, IDs or file hashes and normal connection data).
+- Pictures come from Nexus Mods and other image hosts (avatars, pictures in mod descriptions, video thumbnails); those hosts receive the request and normal connection data.
+- Your API key is stored encrypted on your PC and only sent to Nexus Mods.
+- There is no telemetry and no automatic upload of mods, saves or logs. Nexus Mods has its own [privacy policy](https://help.nexusmods.com/article/20-privacy-policy).

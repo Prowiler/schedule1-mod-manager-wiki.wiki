@@ -70,4 +70,4 @@ Explore pages have an **Endorse** button. Endorsing needs a connected account an
 
 ## Disconnect
 
-Click your name at the top right, then **Disconnect**. The key is removed from your PC.
+Click your name at the top right, then **Disconnect**. The key is removed from your PC. It still works at Nexus until you revoke it there (same page as above).
