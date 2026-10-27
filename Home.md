@@ -1,39 +1,32 @@
-# Welcome to the Mod Manager & Phone App Wiki!
+# Mod Manager & Phone App 3
 
-This Wiki is the central hub for **mod creators** looking to integrate their mods with the **Mod Manager & Phone App** for the game **Schedule I**.<br>
-Our goal is to help you provide users with a seamless and unified interface for configuring your mods via the **Main Menu** and the **in-game Phone App**.
+A mod manager for **Schedule I** that runs inside the game: in the main menu and as an app on your in-game phone.
+Browse and install mods from Nexus Mods, keep them up to date, change their settings and see when something is wrong.
 
----
-
-## 📖 Overview
-The **Mod Manager & Phone App** empowers users by:
-- Offering a **Main Menu Panel** with:
-    - A **Mods Tab** for enabling/disabling installed mods (`.dll`/`.dll.disabled`). *Requires game restart.*
-    - A **Config Tab** for viewing and editing settings for *all* compatible mods *before* starting the game.
-- Providing an intuitive **in-game Phone App ("Settings")** for interactively tweaking mod options during gameplay.
-- Supporting **dynamic updates**, allowing settings changes to potentially take effect immediately (requires mod-side implementation).
-- Displaying dedicated UI controls for common setting types, including **Toggles** (bool), **Input Fields** (string, numbers), **Key Rebinds** (KeyCode), **Dropdowns** (Enum), and **Color Pickers** (Color).
+**Download:** [Nexus Mods](https://www.nexusmods.com/schedule1/mods/397) · works with the IL2CPP and Mono versions of the game (MelonLoader 0.7).
 
 ---
 
-## 🛠️ For Mod Creators
-This Wiki provides essential documentation for leveraging the Mod Manager:
-- **Step-by-step integration guides** reflecting the current requirements.
-- Details on using the **MelonPreferences system** effectively for compatibility.
-- Instructions for implementing **dynamic settings updates** using the event system.
-- Best practices for category naming, display names, and structuring settings.
+## For players
 
-Please explore the key pages:
-- **[Integration Guide](Integration-Guide)**: Start here! Covers core requirements and setup.
-- **[Dynamic Settings Updates](Dynamic-Settings-Updates)**: Learn how to make your settings apply live.
-- **[Known Issues](Known-Issues)**: Understand current limitations.
+| Page | What you find there |
+|---|---|
+| [Installation](Installation) | Install, update from 2.x, uninstall |
+| [Features](Features) | Dashboard, My mods, Explore, Updates, Profiles, Security, the phone app |
+| [Nexus account](Nexus-Account) | Why and how to connect, Free vs. Premium |
+| [Security](Security) | What the startup check does and what its messages mean |
+| [Troubleshooting](Troubleshooting) | Common problems and how to report a bug |
+
+## For mod authors
+
+| Page | What you find there |
+|---|---|
+| [Getting started](Mod-Authors) | Make your settings appear in Mod Manager |
+| [Settings and types](Settings-And-Types) | Which setting types get which editor, names, descriptions, validators |
+| [API reference](API-Reference) | Events, layout, buttons, problems |
+| [Migrating from 2.x](Migrating-From-2) | What changed for existing integrations |
 
 ---
 
-## 🔗 Additional Resources
-- Visit the [Mod Page on Nexus Mods](https://www.nexusmods.com/schedule1/mods/397) for downloads, user feedback, and official updates.
-- Review the [LICENSE](../LICENSE.md) for usage terms.
-
----
-
-🚀 **Ready to integrate?** Jump into the [Integration Guide](Integration-Guide)!
+Bug reports and questions: the **Posts** and **Bugs** tabs on the [Nexus page](https://www.nexusmods.com/schedule1/mods/397).
+[License](LICENSE)
