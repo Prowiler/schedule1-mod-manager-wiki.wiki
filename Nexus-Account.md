@@ -4,20 +4,33 @@ Browsing Explore, versions, changelogs and update checks work **without** an acc
 
 ## Connect
 
-When you open Mod Manager for the first time (after the optional tour) it asks whether you want to connect. You can also click **Connect Nexus** at the top right at any time, or *Settings → Tour and Nexus setup → Connect Nexus Mods*.
-
-![Connect Nexus at the top right](https://raw.githubusercontent.com/wiki/Prowiler/schedule1-mod-manager-wiki/images/header-not-connected.png)
+When you open Mod Manager for the first time (after the optional tour) it asks whether you want to connect:
 
 ![Connect your Nexus Mods account?](https://raw.githubusercontent.com/wiki/Prowiler/schedule1-mod-manager-wiki/images/nexus-invitation.png)
 
-1. Click **Open in browser**. The Nexus Mods page *Settings → API Keys* opens; sign in if asked.
+*Premium accounts download directly in the game; free accounts start downloads on the Nexus website ([see below](#free-and-premium)). **Not now** skips it; everything else works without an account.*
+
+You can also connect at any time with **Connect Nexus** at the top right of the window, or with *Settings → Tour and Nexus setup → Connect Nexus Mods*:
+
+![Connect Nexus at the top right](https://raw.githubusercontent.com/wiki/Prowiler/schedule1-mod-manager-wiki/images/header-not-connected.png)
+
+**Connect Nexus** opens this dialog:
+
+![Connect your Nexus Mods account](https://raw.githubusercontent.com/wiki/Prowiler/schedule1-mod-manager-wiki/images/nexus-connect.png)
+
+1. **Where to find the key**: two pictures of the Nexus Mods website; switch with the arrows or dots.
+2. **The field for your key.**
+3. **Connect** checks the key with Nexus Mods.
+4. **Open in browser** opens the right page on Nexus Mods.
+
+Step by step:
+
+1. Click **Open in browser** (4). The Nexus Mods page *Settings → API Keys* opens; sign in if asked.
 2. Scroll to **Personal API Key** at the bottom. If it is empty, click *Request an API Key*.
-3. Copy the key with the copy button.
-4. Paste it into the field in Mod Manager and click **Connect**.
+3. Copy the key with the copy button next to it.
+4. Paste it into the field (2) and click **Connect** (3).
 
-The two pictures in the dialog show where to find the key (use the arrows or dots to switch).
-
-![Where to find the key](https://raw.githubusercontent.com/wiki/Prowiler/schedule1-mod-manager-wiki/images/nexus-connect.png)
+The second picture in the dialog shows the key on the Nexus page:
 
 ![The Personal API Key](https://raw.githubusercontent.com/wiki/Prowiler/schedule1-mod-manager-wiki/images/nexus-connect-2.png)
 
@@ -25,7 +38,9 @@ Mod Manager checks the key with Nexus Mods and shows your account:
 
 ![Connected](https://raw.githubusercontent.com/wiki/Prowiler/schedule1-mod-manager-wiki/images/nexus-connected.png)
 
-Your name, picture and plan then appear at the top right:
+*Your Nexus picture and plan. **Done** closes the dialog.*
+
+From then on your name, picture and plan are shown at the top right. Click them to disconnect:
 
 ![Account in the header](https://raw.githubusercontent.com/wiki/Prowiler/schedule1-mod-manager-wiki/images/header-connected.png)
 

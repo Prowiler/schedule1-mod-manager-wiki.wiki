@@ -25,18 +25,25 @@ Finished: 15 files checked in 2087 ms.
 
 ## The Security page
 
+**Security** in the navigation (under *Safety*):
+
 ![Security](https://raw.githubusercontent.com/wiki/Prowiler/schedule1-mod-manager-wiki/images/security.png)
 
-- **Your files have been checked**: how many files were checked, how many match the original from Nexus, how many are disabled.
-- **Scan again** checks all files with the normal limits. **Deep scan** gives complex files more time.
-- **Startup protection**: *Protect*, *Warn only* or *Off* (see below).
-- **What gets blocked**: the three kinds of findings Protect blocks.
-- **How protection works**: a short explanation in the window.
-- **Mods, Plugins, Libraries, Mod Manager**: every checked file with its result (*No risks*, a finding, *Not fully checked*, *Blocked*) and where it comes from (*Matches Nexus*, *Origin unknown*, *Not on Nexus*, *Mod Manager*).
+1. **The result**: how many files were checked, how many match the original from Nexus, how many are disabled, and whether startup protection is on. **Scan again** checks all files with the normal limits; **Deep scan** gives complex files more time.
+2. **Startup protection**: *Protect*, *Warn only* or *Off* (see [below](#startup-protection)).
+3. **What gets blocked** (the three kinds of findings Protect blocks) and **How protection works** (a short explanation). Click to open.
+4. **Every checked file**, grouped into *Mods*, *Plugins*, *Libraries* and *Mod Manager*, with its result (*No risks*, a finding, *Not fully checked*, *Blocked*) and where it comes from (*Matches Nexus*, *Origin unknown*, *Not on Nexus*, *Mod Manager*).
 
 Click a file for its details:
 
 ![A checked file](https://raw.githubusercontent.com/wiki/Prowiler/schedule1-mod-manager-wiki/images/security-file.png)
+
+*Auto Clear Completed Deals: no risks, origin not verified yet.*
+
+1. **The file and its result**, here *No risks found in this file*.
+2. **Trust**, **Block** and **Verify with Nexus** (see the table).
+3. **Nexus page** and **Copy report**.
+4. **Details**: *Findings* (what was found, with evidence), *Origin* (whether the file matches Nexus), *Notes* (normal things many mods do, for information) and *File* (path, size, fingerprints). Click a heading to open it.
 
 | Button | What it does |
 |---|---|
@@ -46,7 +53,6 @@ Click a file for its details:
 | **Nexus page** | Opens the mod on Nexus Mods. |
 | **Copy report** | Copies the full result for a bug report or to ask someone. |
 
-Sections: **Findings** (what was found, with evidence), **Origin** (whether the file matches Nexus), **Notes** (normal things many mods do, for information), **File** (path, size, fingerprints).
 
 ## Startup protection
 

@@ -150,7 +150,19 @@ This is how it looks in My mods:
 
 ![Example Mod settings](https://raw.githubusercontent.com/wiki/Prowiler/schedule1-mod-manager-wiki/images/ex-settings.png)
 
-![Audio group, Advanced section and the button](https://raw.githubusercontent.com/wiki/Prowiler/schedule1-mod-manager-wiki/images/ex-settings-bottom.png)
+*The top of Example Mod's Settings tab.*
+
+1. **Enable the feature** controls **Speed** (`ShowWhen`): Speed is only shown while the switch is on.
+2. **Language** has a restart badge on its icon (`MarkRequiresRestart`).
+3. **Reload config** is a button row (`AddButton`) at the end of the main section.
+4. **EXAMPLE MOD · AUDIO** is the group from `SetGroup`; Music comes before Volume (`SetOrder`).
+
+![Audio group and Advanced section](https://raw.githubusercontent.com/wiki/Prowiler/schedule1-mod-manager-wiki/images/ex-settings-bottom.png)
+
+*Scrolled down.*
+
+1. The **Audio** group with its two settings.
+2. The **Advanced** section (`SetAdvanced`). It starts folded; here it was opened.
 
 ## Arrange your settings
 
@@ -164,6 +176,9 @@ This is how it looks in My mods:
 `ShowWhen` follows the switch as the player flips it, before saving. Turning *Enable the feature* off hides *Speed* immediately:
 
 ![Speed is hidden while the feature is off](https://raw.githubusercontent.com/wiki/Prowiler/schedule1-mod-manager-wiki/images/ex-speed-hidden.png)
+
+1. *Enable the feature* was switched off and **Speed** disappeared at once.
+2. The change is not saved yet; the footer offers **Save changes**.
 
 Several categories of one mod are shown one below the other, each with its own heading. Long categories start folded when a mod has more than one; *Advanced* always starts folded. Players can fold and unfold every heading, and Mod Manager remembers it.
 
@@ -179,6 +194,10 @@ ModSettingsEvents.MarkRequiresRestart(settings);   // every setting of a categor
 A description that mentions a restart (for example *"Takes effect after a restart."*) is recognised as well. These settings get a restart badge on their icon. After saving, the footer says *It applies after you restart the game*, the bar at the bottom offers **Restart now**, and the Dashboard lists the change under *Waiting for restart*:
 
 ![A saved restart setting](https://raw.githubusercontent.com/wiki/Prowiler/schedule1-mod-manager-wiki/images/ex-restart.png)
+
+1. **Language** was changed to *Deutsch* and saved.
+2. The footer: *1 change saved · It applies after you restart the game.*
+3. The status bar: *Restart the game to apply 1 change* with **Restart now**.
 
 ## Buttons
 
@@ -227,7 +246,11 @@ Reported problems appear until you clear them or the game restarts:
 
 ![A reported problem on the Dashboard](https://raw.githubusercontent.com/wiki/Prowiler/schedule1-mod-manager-wiki/images/ex-dashboard.png)
 
+*The Dashboard's Needs attention: "Example Mod reports a problem" with the newest message. **Show** opens the list below.*
+
 ![The mod's problem list](https://raw.githubusercontent.com/wiki/Prowiler/schedule1-mod-manager-wiki/images/ex-problem-log.png)
+
+*The mod's problem list. Problems your mod reported are marked REPORTED BY THE MOD; warnings and errors it logged are listed too.*
 
 Messages longer than 300 characters are shortened. Reporting the same message again replaces the older one, and a mod keeps at most 20 reported problems (the oldest go first).
 
