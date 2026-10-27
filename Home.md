@@ -5,6 +5,8 @@ Browse and install mods from Nexus Mods, keep them up to date, change their sett
 
 **Download:** [Nexus Mods](https://www.nexusmods.com/schedule1/mods/397) · works with the IL2CPP and Mono versions of the game (MelonLoader 0.7).
 
+**Updates:** Mod Manager updates itself from the main menu: [how it works](Features#updating-mod-manager-itself).
+
 ---
 
 ## For players

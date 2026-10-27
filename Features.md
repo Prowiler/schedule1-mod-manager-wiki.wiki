@@ -2,7 +2,48 @@
 
 Everything Mod Manager & Phone App 3 can do, page by page, in the order you will usually need it. Orange frames with numbers in the pictures match the numbered lists below them.
 
-**On this page:** [Opening Mod Manager](#opening-mod-manager) · [Dashboard](#dashboard) · [My mods](#my-mods) · [Mods that didn't load](#mods-that-didnt-load) · [JSON files](#json-files) · [Explore](#explore) · [Installing, updating, removing](#installing-updating-removing) · [Updates](#updates) · [Profiles](#profiles) · [Security](#security) · [Phone app](#phone-app) · [Settings](#settings) · [Keyboard and mouse](#keyboard-and-mouse)
+**On this page:** [Updating Mod Manager itself](#updating-mod-manager-itself) · [Opening Mod Manager](#opening-mod-manager) · [Dashboard](#dashboard) · [My mods](#my-mods) · [Mods that didn't load](#mods-that-didnt-load) · [JSON files](#json-files) · [Explore](#explore) · [Installing, updating, removing](#installing-updating-removing) · [Updates](#updates) · [Profiles](#profiles) · [Security](#security) · [Phone app](#phone-app) · [Settings](#settings) · [Keyboard and mouse](#keyboard-and-mouse)
+
+---
+
+## Updating Mod Manager itself
+
+When Nexus Mods has a newer version of Mod Manager & Phone App, a notice appears in the main menu. You need nothing else: no manual download, no copying files.
+
+**Step 1: the notice in the main menu**
+
+![The update notice in the main menu](https://raw.githubusercontent.com/wiki/Prowiler/schedule1-mod-manager-wiki/images/self-update-notice.png)
+
+*A new version is out. The notice sits at the bottom of the main menu and never covers Mod Manager's window.*
+
+1. **The new version** and the one you have. Your mods, settings and profiles stay as they are. When the release has notes, up to four of them are listed under *What's new*; otherwise the notice points to the Versions tab.
+2. **Skip this version** hides the notice for this version for good. The next version is offered again.
+3. **Later** hides it until the next start of the game.
+4. **Update now** opens Mod Manager on its own Versions tab and starts the download: with Premium directly in the game, with a free account on the Nexus website (one click on **Mod Manager Download**).
+
+**Step 2: the install preview**
+
+![The install preview for Mod Manager's own update](https://raw.githubusercontent.com/wiki/Prowiler/schedule1-mod-manager-wiki/images/self-update-preview.png)
+
+*The same preview as for every other mod.*
+
+1. **What happens**: *Update mod*, with the new version.
+2. **The [security check](Security)** of the new files. *Origin* shows whether the file is the original from Nexus.
+3. **Both files** are replaced together: `Mods/ModManager&PhoneApp.dll` and `Plugins/ModManager.Core.dll`. Mod Manager only accepts its complete package, the two files that were built together; anything else is refused.
+4. **Update** confirms.
+
+**Step 3: restart**
+
+![Mod Manager updates when you restart](https://raw.githubusercontent.com/wiki/Prowiler/schedule1-mod-manager-wiki/images/self-update-ready.png)
+
+*A running Mod Manager can't replace its own files, so the update waits for the next start.*
+
+1. **Later** keeps playing. The update stays under **Pending changes** at the bottom of the window, where you can also cancel it, and is installed the next time you start the game.
+2. **Restart now** closes the game and starts it again (in a save, it saves first; host only).
+
+At that start the new files are put in place before any mod loads, and the game restarts **once more by itself** so the new version is loaded. After that, the version at the bottom right of the window shows the new number.
+
+To update by hand instead: close the game and replace both files with the ones from the new download.
 
 ---
 
@@ -285,14 +326,7 @@ Installs, updates and removals **happen at the next start** of the game, before 
 
 New versions are counted on the **Mods** button in the main menu and on **Updates** in the navigation until you have opened Updates. This can be turned off in [Settings](#settings).
 
-### Updating Mod Manager itself
-
-When Nexus Mods has a newer Mod Manager & Phone App, a notice appears in the main menu with what's new:
-
-- **Update now** opens Mod Manager on its own Versions tab and starts the download (with Premium in the game, otherwise on the Nexus website). The usual install preview follows.
-- **Later** hides the notice until the next start. **Skip this version** hides it for this version for good.
-
-Mod Manager only accepts its complete package: the main file and the Core plugin that were built together. At the next start both are replaced, and the game restarts once by itself so the new version loads. Your mods, settings and profiles stay as they are.
+Mod Manager & Phone App itself has its own update notice in the main menu; see [Updating Mod Manager itself](#updating-mod-manager-itself) at the top of this page.
 
 ---
 

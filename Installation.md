@@ -30,7 +30,13 @@ Your mods, their settings and your saves stay exactly as they are. On the first 
 
 ## Later updates
 
-From 3.0 on, Mod Manager updates itself: a notice in the main menu offers each new version (see [Updating Mod Manager itself](Features#updating-mod-manager-itself)). You can still update by hand: close the game and replace both files.
+From 3.0 on, Mod Manager updates itself. When a new version is out, this notice appears in the main menu:
+
+![The update notice in the main menu](https://raw.githubusercontent.com/wiki/Prowiler/schedule1-mod-manager-wiki/images/self-update-notice.png)
+
+**Update now** downloads it, shows the install preview and installs it at the next start. Step by step: [Updating Mod Manager itself](Features#updating-mod-manager-itself).
+
+You can still update by hand: close the game and replace both files.
 
 ## Uninstall
 
