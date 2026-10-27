@@ -14,12 +14,13 @@ When Nexus Mods has a newer version of Mod Manager & Phone App, a notice appears
 
 ![The update notice in the main menu](https://raw.githubusercontent.com/wiki/Prowiler/schedule1-mod-manager-wiki/images/self-update-notice.png)
 
-*A new version is out. The notice sits at the bottom of the main menu and never covers Mod Manager's window.*
+*A new version is out (the notes here are an example). The notice sits at the bottom of the main menu and never covers Mod Manager's window.*
 
-1. **The new version** and the one you have. Your mods, settings and profiles stay as they are. When the release has notes, up to four of them are listed under *What's new*; otherwise the notice points to the Versions tab.
-2. **Skip this version** hides the notice for this version for good. The next version is offered again.
-3. **Later** hides it until the next start of the game.
-4. **Update now** opens Mod Manager on its own Versions tab and starts the download: with Premium directly in the game, with a free account on the Nexus website (one click on **Mod Manager Download**).
+1. **The new version** and the one you have. Your mods, settings and profiles stay as they are.
+2. **What's new**: the release notes of every version since yours, most important first. Up to four fit; the rest are on Mod Manager's Versions tab. A release without notes shows *See what changed on the mod's Versions tab*.
+3. **Skip this version** hides the notice for this version for good. The next version is offered again.
+4. **Later** hides it until the next start of the game.
+5. **Update now** opens Mod Manager on its own Versions tab and starts the download: with Premium directly in the game, with a free account on the Nexus website (one click on **Mod Manager Download**).
 
 **Step 2: the install preview**
 
