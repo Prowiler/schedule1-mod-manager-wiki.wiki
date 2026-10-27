@@ -285,6 +285,15 @@ Installs, updates and removals **happen at the next start** of the game, before 
 
 New versions are counted on the **Mods** button in the main menu and on **Updates** in the navigation until you have opened Updates. This can be turned off in [Settings](#settings).
 
+### Updating Mod Manager itself
+
+When Nexus Mods has a newer Mod Manager & Phone App, a notice appears in the main menu with what's new:
+
+- **Update now** opens Mod Manager on its own Versions tab and starts the download (with Premium in the game, otherwise on the Nexus website). The usual install preview follows.
+- **Later** hides the notice until the next start. **Skip this version** hides it for this version for good.
+
+Mod Manager only accepts its complete package: the main file and the Core plugin that were built together. At the next start both are replaced, and the game restarts once by itself so the new version loads. Your mods, settings and profiles stay as they are.
+
 ---
 
 ## Profiles

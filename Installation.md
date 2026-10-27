@@ -28,6 +28,10 @@ Your mods, their settings and your saves stay exactly as they are. On the first 
 
 **Got it** closes the notice for good.
 
+## Later updates
+
+From 3.0 on, Mod Manager updates itself: a notice in the main menu offers each new version (see [Updating Mod Manager itself](Features#updating-mod-manager-itself)). You can still update by hand: close the game and replace both files.
+
 ## Uninstall
 
 Delete `Mods/ModManager&PhoneApp.dll` and `Plugins/ModManager.Core.dll`.
