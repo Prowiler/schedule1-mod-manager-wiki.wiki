@@ -10,7 +10,7 @@ One download works for both game versions. Mod Manager picks the right one by it
 ## Install
 
 1. Download the file from [Nexus Mods](https://www.nexusmods.com/schedule1/mods/397) ("Manual" or "Vortex").
-2. Copy the `Mods` and `Plugins` folders from the archive into your game folder.
+2. Open the `ModManager&PhoneApp` folder in the archive and copy its `Mods` and `Plugins` folders into your game folder.
    You should end up with:
    - `Mods/ModManager&PhoneApp.dll`
    - `Plugins/ModManager.Core.dll`
