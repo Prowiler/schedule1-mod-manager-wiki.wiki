@@ -1,32 +1,48 @@
 Mod Manager & Phone App - LICENSE
 
-Copyright (c) 2025. All rights reserved.
+Copyright (c) 2025 Prowiler. All rights reserved.
+
+"Mod Manager & Phone App" (the "Mod") means the files Mod Manager & Phone App is distributed as, including ModManager&PhoneApp.dll and ModManager.Core.dll, and all later versions of them. "Copyright holder" means Prowiler, the author of the Mod.
 
 License Grant:
 
-The copyright holder grants you ("Licensee") a limited, non-exclusive, non-transferable, revocable license to install and use one copy of this software modification ("Mod") solely for your personal, non-commercial use with the specified compatible game ("Schedule I").
+The copyright holder grants you ("Licensee") a limited, non-exclusive, non-transferable, revocable license to install and use the Mod with the game Schedule I for personal, non-commercial purposes. You may install it in as many of your own copies of the game as you like (for example the IL2CPP and the Mono version) and keep backup copies for yourself.
+
+Videos and streams:
+
+You may show the Mod in videos, streams and screenshots, including monetized ones. A link to the official download page is appreciated but not required.
+
+Mod authors:
+
+Authors of other mods may, without asking:
+
+1.  reference ModManager&PhoneApp.dll when building their own mod, so that their mod uses the Mod's public interface (the types and members documented in the official documentation);
+2.  copy the code examples from the official documentation into their own mods, under any license of their choice;
+3.  name the Mod as a requirement of their mod and link to its official download page.
+
+This does not allow shipping the Mod's files, or parts of them, together with another mod. Players install the Mod from its official download page.
 
 Restrictions:
 
-Unless otherwise explicitly agreed upon in writing by the copyright holder (2025), you are expressly prohibited from doing any of the following:
+Unless the copyright holder has agreed otherwise in writing, and except as allowed above, you may not:
 
-1.  Decompilation and Reverse Engineering: You may not decompile, disassemble, reverse engineer, or otherwise attempt to derive the source code or underlying structure, ideas, or algorithms of the Mod, except to the extent that such activity is expressly permitted by applicable law notwithstanding this limitation.
-2.  Modification: You may not modify, adapt, translate, or create derivative works based on the Mod or any part thereof.
-3.  Distribution and Redistribution: You may not distribute, redistribute, sublicense, rent, lease, lend, sell, assign, or otherwise transfer the Mod, copies of the Mod, or any rights granted by this license to any third party, whether for commercial or non-commercial purposes. This includes, but is not limited to, uploading the Mod to websites, file-sharing services, or modding platforms other than the original official distribution point designated by the copyright holder.
-4.  Commercial Use: You may not use the Mod for any commercial purpose, including but not limited to selling the Mod, selling access to the Mod, or using the Mod as part of a commercial service.
-5.  Removing Notices: You may not remove or alter any copyright, trademark, or other proprietary notices contained within or on the Mod.
+1.  Decompilation and Reverse Engineering: decompile, disassemble, reverse engineer, or otherwise attempt to derive the source code or underlying structure, ideas, or algorithms of the Mod, except to the extent that such activity is expressly permitted by applicable law notwithstanding this limitation.
+2.  Modification: modify, adapt, translate, or create derivative works of the Mod or any part of it. Mods that only use the Mod's public interface as described above are not derivative works of the Mod.
+3.  Distribution and Redistribution: distribute, redistribute, sublicense, rent, lease, lend, sell, assign, or otherwise transfer the Mod, copies of the Mod, or any rights granted by this license to any third party, whether for commercial or non-commercial purposes. This includes uploading the Mod to websites, file-sharing services, or modding platforms other than the official distribution point designated by the copyright holder (Nexus Mods, https://www.nexusmods.com/schedule1/mods/397).
+4.  Commercial Use: sell the Mod, sell access to the Mod, or use the Mod as part of a paid service. Showing it in videos and streams is allowed as described above.
+5.  Removing Notices: remove or alter any copyright, trademark, or other proprietary notices contained within or on the Mod.
 
 Ownership:
 
-This license does not grant you any ownership rights to the Mod. The copyright holder retains all right, title, and interest in and to the Mod, including all intellectual property rights therein.
+This license does not grant you any ownership rights to the Mod. The copyright holder retains all right, title, and interest in and to the Mod, including all intellectual property rights therein. Settings, profiles and other files you create with the Mod are yours; other authors' mods keep their own licenses, also when the Mod installs, manages or bundles them.
 
-Disclaimer of Warranty:
+Disclaimer of Warranty and Limitation of Liability:
 
-THE MOD IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE MOD OR THE USE OR OTHER DEALINGS IN THE MOD.
+The Mod is provided free of charge and "as is", without warranty of any kind, to the extent permitted by applicable law. The copyright holder is not liable for damages arising from the use of the Mod, except for damages caused intentionally or by gross negligence, for injury to life, body or health, and where liability cannot be excluded by law. Security checks performed by the Mod can miss threats and can flag legitimate code; their results are not a guarantee that a file is harmless.
 
 Governing Law:
 
-This license shall be governed by and construed in accordance with the laws of the jurisdiction deemed applicable by the copyright holder, without regard to its conflict of law provisions.
+This license is governed by the laws of the Federal Republic of Germany, excluding its conflict-of-law rules. If you use the Mod as a consumer, the mandatory consumer protection laws of the country where you live continue to apply.
 
 Termination:
 

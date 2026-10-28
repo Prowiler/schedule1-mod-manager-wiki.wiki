@@ -78,6 +78,8 @@ The DLL targets .NET Framework 4.7.2 (`net472`), with the assembly name `ModMana
 
 If Mod Manager is missing, your mod does not load and MelonLoader logs a missing assembly. Mod Manager itself explains this to players as *A required mod is missing*.
 
+**License:** you may build against `ModManager&PhoneApp.dll`, copy the code examples from this wiki into your mod under any license you like, and name Mod Manager as a requirement. You may not ship its files with your mod. Details: [License](LICENSE), *Mod authors*.
+
 ### The example
 
 This mod uses everything the API offers.
