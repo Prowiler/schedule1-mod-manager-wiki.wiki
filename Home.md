@@ -1,4 +1,4 @@
-# Mod Manager & Phone App 3
+# Mod Manager & Phone App 3 **(Coming VERY Soon)**
 
 A mod manager for **Schedule I** that runs inside the game: in the main menu and as an app on your in-game phone.
 Browse and install mods from Nexus Mods, keep them up to date, change their settings and see when something is wrong.
